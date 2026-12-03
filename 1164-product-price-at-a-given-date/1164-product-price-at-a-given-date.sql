@@ -10,7 +10,6 @@ FROM Products p
 JOIN latest l
     ON p.product_id = l.product_id
    AND p.change_date = l.max_date
-
 UNION
 SELECT DISTINCT product_id, 10 AS price
 FROM Products
